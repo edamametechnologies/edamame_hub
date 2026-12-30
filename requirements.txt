@@ -1,2 +1,2 @@
-mdutils
-playwright
+mdutils==1.9.2
+playwright==1.66.1
